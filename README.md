@@ -1,5 +1,3 @@
-## Hi there 👋
-
 I'm a vibe coder who turns ideas into open-source tools for everybody.
 
 No formal background, just curiosity and too much free time.
